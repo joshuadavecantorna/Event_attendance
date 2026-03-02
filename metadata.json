@@ -1,0 +1,7 @@
+{
+  "name": "Event Attendance QR Scanner",
+  "description": "An offline-first event attendance system with dual-format QR scanning, SQLite storage, and PDF export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

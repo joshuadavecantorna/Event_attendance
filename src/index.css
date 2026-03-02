@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6750A4;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #EADDFF;
+  --color-on-primary-container: #21005D;
+  --color-secondary: #625B71;
+  --color-surface: #FEF7FF;
+  --color-surface-variant: #E7E0EB;
+  --color-outline: #79747E;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+body {
+  @apply bg-surface text-neutral-900 font-sans antialiased;
+}
+
+.m3-card {
+  @apply bg-white rounded-2xl border border-surface-variant shadow-sm overflow-hidden;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top, 1rem);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.m3-button-filled {
+  @apply bg-primary text-on-primary px-6 py-2.5 rounded-full font-medium transition-all hover:shadow-md active:scale-95 disabled:opacity-50;
+}
+
+.m3-button-tonal {
+  @apply bg-primary-container text-on-primary-container px-6 py-2.5 rounded-full font-medium transition-all hover:shadow-sm active:scale-95;
+}
+
+.m3-fab {
+  @apply fixed bottom-6 right-6 w-14 h-14 bg-primary-container text-on-primary-container rounded-2xl shadow-lg flex items-center justify-center transition-transform hover:scale-110 active:scale-95;
+}
+
